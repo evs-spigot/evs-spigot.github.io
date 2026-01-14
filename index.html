@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="x-apple-disable-message-reformatting" content="true" />
+
+  <title>Evisual • SpigotMC / NMS Plugin Developer</title>
+  <meta name="description" content="Evisual — SpigotMC plugin developer specializing in NMS, packets, and performance-critical Minecraft systems. Focused on stability under load, profiling, and timing-driven optimization." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Evisual • SpigotMC / NMS Plugin Developer" />
+  <meta property="og:description" content="Performance-first SpigotMC development with NMS and packet-level systems. Built to scale, profiled under load, and validated with timing reports." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#0b1020;
+      --text:rgba(255,255,255,.92);
+      --muted:rgba(255,255,255,.72);
+      --faint:rgba(255,255,255,.55);
+      --accent:#7c5cff;
+      --accent2:#35d0ff;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      --max:1060px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+      color:var(--text);
+      background:
+        radial-gradient(900px 600px at 18% 10%, rgba(124,92,255,.25), transparent 60%),
+        radial-gradient(900px 600px at 82% 20%, rgba(53,208,255,.18), transparent 55%),
+        var(--bg);
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max);margin:0 auto;padding:28px 18px 72px}
+    .card{
+      background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.04));
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+    }
+
+    header{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);
+      background:rgba(11,16,32,.7);border-bottom:1px solid rgba(255,255,255,.06)}
+    header .inner{max-width:var(--max);margin:0 auto;padding:14px 18px;
+      display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:10px;align-items:center}
+    .mark{width:34px;height:34px;border-radius:12px;
+      background:radial-gradient(circle at 30% 30%,var(--accent),transparent 60%),
+               radial-gradient(circle at 70% 60%,var(--accent2),transparent 65%)}
+    nav{display:flex;gap:12px}
+    .pill{padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.12);
+      background:rgba(255,255,255,.04);font-size:13px;color:var(--muted)}
+    .cta{padding:10px 16px;border-radius:999px;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      color:#0b1020;font-weight:800}
+
+    .hero{display:grid;grid-template-columns:1.4fr .6fr;gap:18px;margin-top:28px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}nav{display:none}}
+
+    h1{margin:0 0 10px;font-size:40px;letter-spacing:-.6px}
+    .lead{color:var(--muted);max-width:64ch}
+
+    .stats{display:grid;gap:12px}
+    .stat{padding:14px;border-radius:14px;
+      background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10)}
+    .stat b{display:block;font-size:14px}
+    .stat span{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+
+    section{margin-top:26px}
+    h2{font-size:18px;margin-bottom:6px}
+    .sectionNote{color:var(--muted);font-size:13px;max-width:72ch}
+
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    @media(max-width:900px){.projects{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.projects{grid-template-columns:1fr}}
+
+    .project{padding:16px}
+    .project h3{margin:0 0 6px;font-size:16px}
+    .project p{margin:0;color:var(--muted);font-size:13px}
+    .tag{float:right;font-size:12px;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      color:#0b1020;padding:6px 10px;border-radius:999px;font-weight:800}
+    .meta{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+    .chip{font-size:12px;padding:6px 10px;border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);color:var(--faint)}
+
+    .contact{padding:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    footer{text-align:center;margin-top:24px;color:rgba(255,255,255,.5);font-size:12px}
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="inner">
+    <div class="brand">
+      <div class="mark"></div>
+      <div>
+        <b>Evisual</b><br>
+        <span style="font-size:12px;color:var(--muted)">SpigotMC • NMS • Packets</span>
+      </div>
+    </div>
+    <nav>
+      <a class="pill" href="#projects">Projects</a>
+      <a class="pill" href="#approach">Approach</a>
+      <a class="pill" href="#contact">Contact</a>
+    </nav>
+    <a class="cta" href="#contact">Work With Me</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="card" style="padding:26px">
+      <h1>Performance-first Minecraft systems built to survive real player load.</h1>
+      <p class="lead">
+        I’m Evisual, a SpigotMC plugin developer specializing in NMS and packet-level systems.
+        My work focuses on gameplay logic that stays stable under real player load—backed by profiling,
+        targeted optimization, and timing reports to validate behavior under stress.
+      </p>
+      <p class="lead">
+        I treat tick time as a budget. I actively profile hot paths, stress test features,
+        and use timing data to ensure performance remains predictable as player counts,
+        checks, and events scale.
+      </p>
+      <div style="margin-top:14px">
+        <a class="cta" href="#projects">View Projects</a>
+        <a class="pill" href="https://github.com/evs-spigot" target="_blank">GitHub</a>
+        <a class="pill" href="mailto:evsualdev@gmail.com">Email</a>
+      </div>
+    </div>
+
+    <aside class="card" style="padding:18px">
+      <div class="stats">
+        <div class="stat">
+          <b>Built for scale</b>
+          <span>Systems are profiled under load using timing reports to identify bottlenecks and verify optimizations.</span>
+        </div>
+        <div class="stat">
+          <b>NMS & packet-level engineering</b>
+          <span>Low-level access is powerful but fragile. I design abstraction layers that survive version changes.</span>
+        </div>
+        <div class="stat">
+          <b>Predictable performance</b>
+          <span>Async where safe, minimal allocations in hot paths, and optimizations that are measured—not assumed.</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <section id="projects">
+    <h2>Selected Work</h2>
+    <p class="sectionNote">
+      Projects that best represent my approach to correctness, performance, and maintainability.
+    </p>
+
+    <div class="projects">
+      <div class="card project">
+        <span class="tag">NMS + Packets</span>
+        <h3>Arsenic — Anti-Cheat</h3>
+        <p>
+          A packet and NMS-based anti-cheat supporting versions 1.8 through 1.21.x.
+          Designed as a multi-module system with clear separation between checks,
+          version adapters, and persistence. Profiling and timing reports are used
+          to ensure checks remain performant under heavy player load.
+        </p>
+        <div class="meta">
+          <span class="chip">Java</span>
+          <span class="chip">Spigot / Paper</span>
+          <span class="chip">NMS</span>
+          <span class="chip">SQLite</span>
+          <span class="chip">Multi-version</span>
+        </div>
+      </div>
+
+      <div class="card project">
+        <span class="tag">ML / Math</span>
+        <h3>RLEnvironment</h3>
+        <p>
+          A reinforcement learning environment inside Minecraft demonstrating how
+          machine learning concepts and mathematical modeling can be integrated into
+          a live world. Built as a portfolio and research project rather than a
+          production plugin.
+        </p>
+        <div class="meta">
+          <span class="chip">Java</span>
+          <span class="chip">Q-learning</span>
+          <span class="chip">Visualization</span>
+          <span class="chip">Data Logging</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach">
+    <h2>How I Work</h2>
+    <p class="sectionNote">
+      My focus is long-term stability—systems that behave consistently under real conditions, not just ideal ones.
+    </p>
+
+    <div class="card" style="padding:18px">
+      <h2>My Approach</h2>
+      <p class="lead">
+        I approach development with a performance-aware mindset from the start. Features are designed with clear
+        execution paths, explicit state management, and predictable complexity so behavior remains understandable
+        as systems grow.
+      </p>
+
+      <p class="lead">
+        I regularly profile code under load, review timing reports, and stress-test scenarios that resemble real
+        server conditions. Optimizations are driven by data rather than guesswork, ensuring improvements are
+        measurable and regressions are caught early.
+      </p>
+
+      <p class="lead">
+        The result is gameplay logic that feels smooth to players, stays responsive at scale, and remains
+        maintainable when versions, features, or server demands change.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card contact">
+      <div>
+        <b>Let’s build something solid.</b>
+        <span style="color:var(--muted)">
+          Email: <a href="mailto:evsualdev@gmail.com">evsualdev@gmail.com</a> • Discord: @Evsual
+        </span>
+      </div>
+      <a class="cta" href="mailto:evsualdev@gmail.com">Email Me</a>
+    </div>
+  </section>
+
+  <footer>
+    © <script>document.write(new Date().getFullYear())</script> Evisual • Performance, clarity, and systems that scale.
+  </footer>
+</main>
+</body>
+</html>
